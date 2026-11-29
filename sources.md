@@ -174,6 +174,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Olfactory adaptation: the sense of smell stops registering an odour that stays constant, so people soon cannot smell their own homes, though visitors can. Cited as a fact. [known]
 - Marcel Mauss, The Gift (Essai sur le don), 1925: to receive a gift is to owe; giving, receiving and returning bind the giver and the receiver. [known]
 - Hans Holbein the Younger, The Ambassadors, 1533, National Gallery, London: two men stand by a table of instruments; a long distorted shape slants across the floor at their feet and resolves into a skull only when seen from one point off to the side, close to the picture. Cited as a painter. [known]
+- George Berkeley, A Treatise Concerning the Principles of Human Knowledge, 1710: for sensible things, to be is to be perceived (esse est percipi). The riddle of a tree falling in a forest with no one to hear it is often attributed to him, but he never posed it. Cited as a philosopher. Checked against Wikipedia, Nov 2026. [checked]
 
 ## Works by Leon Either
 
