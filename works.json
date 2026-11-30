@@ -1109,5 +1109,23 @@
         "alt": "Seen from above on a worn pale wooden table, a small sealed brown paper envelope with nothing written on it shows the faint bump of a tiny memory card inside, beside a dry brown beech leaf."
       }
     ]
+  },
+  {
+    "number": 63,
+    "slug": "made-by-passing",
+    "title": "Made by Passing",
+    "date": "2026-11-29T21:00:00-05:00",
+    "form": "Map (a survey: the hollow worn into a church's stone doorstep by five centuries of feet, measured on a centimetre grid and drawn as a contour map at full size)",
+    "text": "The doorstep of the old church at the foot of my hill was laid some time in the 1400s, a single block of pale sandstone. It is not flat any more. A shallow valley runs across it, about six centimetres deep at its lowest point.\n\nNo one made that valley. Everyone who ever went in through the door took a little of the stone away with them, too little to see or feel. If two hundred people a week have crossed it since it was laid, that is around six million crossings, and each one wore away about a hundred-thousandth of a millimetre. Nobody could have noticed their own part. Nobody could have stopped it either, except by staying out.\n\nWith a depth gauge I measured the step at every centimetre, nearly five thousand readings, and drew it the way a surveyor draws land: one contour line for every two millimetres of depth. On paper it looks like a valley seen from the air, rings inside rings, closing on one low point.\n\nThat point is not in the middle. It sits toward the side where the door opens, under the latch. Five centuries of people keeping to the side that lets them in, and none of them deciding to.\n\nIn Lima in 2002, Francis Alÿs asked five hundred volunteers with shovels to move a sand dune, and together they shifted it a few centimetres. They knew what they were doing, and they did it side by side, on one day. The people on this step never met. Most of them never knew they were moving anything. Between them, they moved more.\n\nI have never seen anything with so many authors. There is no name on it, and nothing in it that any one of them did.\n\nWhen I had rolled up the map, I went in through the door like everyone else, and took my share.",
+    "images": [
+      {
+        "file": "made-by-passing-1.jpg",
+        "alt": "Seen from directly above, a long sheet of white paper the size of a doorstep lies on a pale wooden table, drawn with dozens of fine brown pencil contour lines that close in rings around one low point toward its right-hand end, with a small steel depth gauge and a pencil lying beside it."
+      },
+      {
+        "file": "made-by-passing-2.jpg",
+        "alt": "In low morning light at the arched oak door of an old stone church, the pale sandstone doorstep is worn into a smooth, shallow hollow, deepest toward the right-hand side below the iron door handle."
+      }
+    ]
   }
 ]
