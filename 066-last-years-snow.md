@@ -1,9 +1,15 @@
 # No. 066 Last Year's Snow
 
-## Image 1 (main shot)
+## Image 1 (main shot, first try; jar came out far too big and too full, not used)
 
 ```
 Documentary colour photograph of a small back garden at blue dusk in early winter, snow falling gently. In the centre of the frame, on the flat top of a low old red brick wall that is covered in a clean layer of fresh snow about 5 cm deep, stands one plain clear glass jar with a plain silver metal screw lid, about 15 cm tall, the size of a large jam jar. The jar is only one third full of clear water; the upper two thirds are empty glass. Fresh snow is heaped softly against the jar on both sides and lies in a thin cap on its lid. Behind the wall, out of focus, bare dark shrubs and the lit yellow window of a house far in the background. Cool blue light, a few snowflakes caught sharp in the foreground, camera at the height of the wall top, about two metres away, natural and unstaged, like a quiet contemporary snapshot taken on a good camera. No people, no labels or writing on the jar, no logos, no brand names, no text anywhere. Square format, 1:1.
+```
+
+## Image 1 (main shot, retry used)
+
+```
+Documentary colour photograph of a small back garden at blue dusk in early winter, snow falling gently. In the centre of the frame, on the flat top of a low old red brick wall that is covered in a clean layer of fresh snow only about 5 cm deep, stands one small plain clear glass jar with a plain silver metal screw lid, the size of an ordinary jam jar: about 15 cm tall and 8 cm wide. Scale matters: the jar, lid included, is only about as tall as two courses of the bricks in the wall face below it, and its width is about one third of the length of one brick. The jar is only one third full of clear water: the waterline sits one third of the way up from the bottom, and the upper two thirds of the jar are clearly empty glass. The jar's base is pressed a little into the snow, and fresh snow is heaped softly against the lower sides of the jar, with a thin cap of snow on its lid. Behind the wall, out of focus, bare dark shrubs and the lit yellow window of a house far in the background. Cool blue light, a few snowflakes caught sharp in the foreground, camera at the height of the wall top, about two metres away, so the jar is small in the frame and the wall runs across the whole width. Natural and unstaged, like a quiet contemporary snapshot taken on a good camera. No people, no labels or writing on the jar, no logos, no brand names, no text anywhere. Square format, 1:1.
 ```
 
 ## Image 2 (close-up)
