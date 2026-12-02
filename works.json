@@ -1181,5 +1181,23 @@
         "alt": "Close up at eye level of the glass jar on the wall, the water inside frozen into clear ice with a few trapped bubbles, while snowflakes settle on its metal lid and on the snow around it."
       }
     ]
+  },
+  {
+    "number": 67,
+    "slug": "declared-night",
+    "title": "Declared Night",
+    "date": "2026-12-01T21:00:00-05:00",
+    "form": "Data or record (a photographic record: for a year, the sky photographed each evening at the moment the streetlamp's light sensor switched it on, shown as one grid of prints)",
+    "text": "The streetlamp outside my window has a small eye on top of it, a cell that measures the light. When the evening falls past a certain level, the lamp decides that it is night and comes on. It decides once a day, and it never hesitates.\n\nFor a year I watched for that moment. Each evening, when the lamp came on, I photographed the sky above the roofs opposite.\n\nI thought I would end up with the same picture three hundred and sixty-five times. Instead I have skies that hardly belong together. In June the lamp waits until the blue is deep and the first star is out. On a wet afternoon in November it gave up at a quarter to four, under cloud the colour of pewter. After snow, the light thrown back from the ground kept it waiting long past sunset. By the lamp's measure, every one of these is the same moment: the first moment of night.\n\nEubulides of Miletus put the puzzle in grains of sand. One grain is not a heap. Add one grain to what is not a heap and you do not make a heap. And yet there are heaps. Dusk is made the same way. No single minute turns day into night, and still the night comes.\n\nThe lamp gets past the puzzle by not seeing it. It needs a line, so it draws one, and from then on the line is real for everyone who walks beneath it. Many of the lines we live by were drawn like this: the night someone turns eighteen, the degree at which a temperature becomes a fever. The line is not in the world. It is in the deciding, and it is useful because it does not hesitate.\n\nI still cannot say where evening ends. Every evening a small eye on a pole knows exactly, and it has never once been right, or wrong.",
+    "images": [
+      {
+        "file": "declared-night-1.jpg",
+        "alt": "Seen from an upstairs window at dusk, a grey metal streetlamp on a quiet street of brick terraced houses has just come on, a small round sensor cap on top of its glowing head, while the sky above the slate roofs opposite is still a deep clear blue."
+      },
+      {
+        "file": "declared-night-2.jpg",
+        "alt": "In soft daylight, a pale plaster wall is covered by a regular grid of small square colour prints, each showing the same line of slate roofs and chimneys under a different sky: pale grey, deep blue with a single star, heavy pewter cloud, pink after sunset, white after snow."
+      }
+    ]
   }
 ]
