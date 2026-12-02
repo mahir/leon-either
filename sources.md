@@ -179,6 +179,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Jacques Derrida, Of Hospitality (with Anne Dufourmantelle), 1997: distinguishes conditional hospitality from an absolute or unconditional hospitality that welcomes the arrival before asking their name or identity, and holds that the absolute kind can never be fully practised, only aimed at. Cited with two customs of the empty place: the extra place setting laid for an unexpected guest or traveller at the Polish Christmas Eve supper (Wigilia), and the cup of wine poured for the prophet Elijah at the Passover Seder, when the door is opened for him. [known]
 - Wilson A. Bentley, a farmer in Jericho, Vermont, who first photographed a single snow crystal through a microscope in 1885 and made more than five thousand photomicrographs of snow crystals over his life, finding no two alike. Cited for the singularity of each crystal against the sameness of the meltwater. [known]
 - Eubulides of Miletus, fourth century BC: credited with the sorites or heap paradox. One grain of sand is not a heap, and adding one grain to what is not a heap never makes a heap, yet heaps exist; the puzzle is about vague boundaries with no sharp line. Cited as a philosopher. [known]
+- Plato, Theaetetus (174a): Socrates tells how Thales, looking up at the stars, fell into a well, and a witty Thracian servant girl laughed that he was so eager to know what was in the sky that he could not see what lay at his feet. Cited for the well as a place known only from above. [known]
 
 ## Works by Leon Either
 
