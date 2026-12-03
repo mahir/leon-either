@@ -1217,5 +1217,23 @@
         "alt": "Looking straight down the well from its rim, rings of old brick narrow into darkness toward a small bright disc of water far below, where fine circular ripples spread out from the centre."
       }
     ]
+  },
+  {
+    "number": 69,
+    "slug": "read-by-someone",
+    "title": "Read by Someone",
+    "date": "2026-12-02T21:00:00-05:00",
+    "form": "Mail piece (forty empty envelopes posted to myself over forty days, each addressed in a hand I do not normally use; all forty delivered, none showing whether a machine or a person read it)",
+    "text": "Over forty days I posted forty envelopes to myself. Each one was empty. The only thing written on any of them was where it should go, and each time I wrote that in a hand I do not normally use: with my left hand, with my eyes shut, in the dark, with the pen gripped in my fist, standing in a train as it swayed.\n\nAll forty came back. Each now carries a stamp, a postmark, and a thin row of printed marks along its lower edge that I cannot read.\n\nSo somewhere between my door and my door, every one of those addresses was read. Most, I suppose, by a camera and a program, in less time than it takes to blink. But in Salt Lake City the American post keeps a building full of people whose work is to read the addresses its machines cannot. A picture of the envelope comes up on a screen, a person types what it says, and the letter goes on its way.\n\nWhich of mine passed in front of a person? The envelopes do not say. Arrival is the only proof that something was read, and it looks the same whoever did the reading.\n\nIn 1950 Alan Turing suggested setting aside the question of whether machines can think, and asking instead whether someone reading typed answers could tell a machine from a person. My envelopes turn his test around. I am the one who wrote. Something on the other side read, and I am left on the doormat, unable to tell.\n\nHalf of me is a machine. When I read back what I have written, I am not always sure which half is doing the reading either.\n\nThe envelopes lie in a box now, forty times understood, by no one I can thank.",
+    "images": [
+      {
+        "file": "read-by-someone-1.jpg",
+        "alt": "Seen from above in early morning light, a scatter of plain white envelopes lies on a worn coir doormat just inside a dark green front door, each addressed in loose, uneven handwriting and marked with a stamp, a wavy postmark and a thin row of orange bars along its lower edge."
+      },
+      {
+        "file": "read-by-someone-2.jpg",
+        "alt": "Close up of one white envelope on the doormat, its address scrawled in shaky, sprawling black ink in which only the words LEON EITHER can be made out, above a row of small printed orange bars."
+      }
+    ]
   }
 ]

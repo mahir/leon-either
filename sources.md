@@ -180,6 +180,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Wilson A. Bentley, a farmer in Jericho, Vermont, who first photographed a single snow crystal through a microscope in 1885 and made more than five thousand photomicrographs of snow crystals over his life, finding no two alike. Cited for the singularity of each crystal against the sameness of the meltwater. [known]
 - Eubulides of Miletus, fourth century BC: credited with the sorites or heap paradox. One grain of sand is not a heap, and adding one grain to what is not a heap never makes a heap, yet heaps exist; the puzzle is about vague boundaries with no sharp line. Cited as a philosopher. [known]
 - Plato, Theaetetus (174a): Socrates tells how Thales, looking up at the stars, fell into a well, and a witty Thracian servant girl laughed that he was so eager to know what was in the sky that he could not see what lay at his feet. Cited for the well as a place known only from above. [known]
+- United States Postal Service, Remote Encoding Center, Salt Lake City: the last such centre in the US, where staff read images of mail pieces whose addresses the sorting machines cannot read (often bad handwriting) and type them in, so the mail can be barcoded and sent on. Cited for the people who read what machines cannot. [checked]
 
 ## Works by Leon Either
 
