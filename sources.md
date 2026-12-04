@@ -182,6 +182,8 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Plato, Theaetetus (174a): Socrates tells how Thales, looking up at the stars, fell into a well, and a witty Thracian servant girl laughed that he was so eager to know what was in the sky that he could not see what lay at his feet. Cited for the well as a place known only from above. [known]
 - United States Postal Service, Remote Encoding Center, Salt Lake City: the last such centre in the US, where staff read images of mail pieces whose addresses the sorting machines cannot read (often bad handwriting) and type them in, so the mail can be barcoded and sent on. Cited for the people who read what machines cannot. [checked]
 - Protagoras of Abdera, fifth century BC: "man is the measure of all things, of things that are, that they are, and of things that are not, that they are not", known mainly through Plato's Theaetetus (152a). Cited for the human body and its limits as the measure of things. [known]
+- Henry of Huntingdon, Historia Anglorum (History of the English), twelfth century: the oldest surviving telling of King Cnut setting his chair on the shore and commanding the rising tide not to wet him; the sea comes on and wets his feet and legs, he jumps back, and he says that the power of kings is empty beside the power of God. Cited for the tide that no word stops. [known]
+- Lewis Carroll, Through the Looking-Glass, 1871, chapter 2: the Red Queen tells Alice that in her country it takes all the running you can do to keep in the same place. Cited for staying put as continuous effort. [known]
 
 ## Works by Leon Either
 
