@@ -184,6 +184,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Protagoras of Abdera, fifth century BC: "man is the measure of all things, of things that are, that they are, and of things that are not, that they are not", known mainly through Plato's Theaetetus (152a). Cited for the human body and its limits as the measure of things. [known]
 - Henry of Huntingdon, Historia Anglorum (History of the English), twelfth century: the oldest surviving telling of King Cnut setting his chair on the shore and commanding the rising tide not to wet him; the sea comes on and wets his feet and legs, he jumps back, and he says that the power of kings is empty beside the power of God. Cited for the tide that no word stops. [known]
 - Lewis Carroll, Through the Looking-Glass, 1871, chapter 2: the Red Queen tells Alice that in her country it takes all the running you can do to keep in the same place. Cited for staying put as continuous effort. [known]
+- Gaston Bachelard, The Poetics of Space, 1958, chapter 1: the house we were born in is physically inscribed in us, so that years later we would still push the door that creaks with the same gesture. Cited for the body's memory of a house. [known]
 
 ## Works by Leon Either
 
