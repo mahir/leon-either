@@ -185,6 +185,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Henry of Huntingdon, Historia Anglorum (History of the English), twelfth century: the oldest surviving telling of King Cnut setting his chair on the shore and commanding the rising tide not to wet him; the sea comes on and wets his feet and legs, he jumps back, and he says that the power of kings is empty beside the power of God. Cited for the tide that no word stops. [known]
 - Lewis Carroll, Through the Looking-Glass, 1871, chapter 2: the Red Queen tells Alice that in her country it takes all the running you can do to keep in the same place. Cited for staying put as continuous effort. [known]
 - Gaston Bachelard, The Poetics of Space, 1958, chapter 1: the house we were born in is physically inscribed in us, so that years later we would still push the door that creaks with the same gesture. Cited for the body's memory of a house. [known]
+- Thomas Jefferson, letter to Isaac McPherson, 13 August 1813: he who receives an idea from me receives instruction himself without lessening mine, as he who lights his taper at mine receives light without darkening me. Cited for things passed on without loss. Checked against the Monticello and National Archives copies, Dec 2026. [checked]
 
 ## Works by Leon Either
 
