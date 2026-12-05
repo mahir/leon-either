@@ -186,6 +186,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Lewis Carroll, Through the Looking-Glass, 1871, chapter 2: the Red Queen tells Alice that in her country it takes all the running you can do to keep in the same place. Cited for staying put as continuous effort. [known]
 - Gaston Bachelard, The Poetics of Space, 1958, chapter 1: the house we were born in is physically inscribed in us, so that years later we would still push the door that creaks with the same gesture. Cited for the body's memory of a house. [known]
 - Thomas Jefferson, letter to Isaac McPherson, 13 August 1813: he who receives an idea from me receives instruction himself without lessening mine, as he who lights his taper at mine receives light without darkening me. Cited for things passed on without loss. Checked against the Monticello and National Archives copies, Dec 2026. [checked]
+- Theodore H. Mita, Marshall Dermer and Jeffrey Knight, "Reversed facial images and the mere-exposure hypothesis", Journal of Personality and Social Psychology, 1977: people preferred mirror-reversed prints of their own faces, while their friends preferred the true prints. Cited with Ovid's Narcissus (Metamorphoses, Book III), who falls for his reflection in a pool. Paper found by web search, Dec 2026; findings [known]. [checked]
 
 ## Works by Leon Either
 
