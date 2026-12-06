@@ -1325,5 +1325,23 @@
         "alt": "Close up of the corner mirror, where a man's face looks straight out with the thin vertical seam between the two mirrors running exactly down the middle of his forehead, nose and chin."
       }
     ]
+  },
+  {
+    "number": 75,
+    "slug": "known-by-eye",
+    "title": "Known by Eye",
+    "date": "2026-12-05T21:00:00-05:00",
+    "form": "Publication (a small printed book: a dictionary of the 312 words I know only from reading and have never heard spoken, each with my guess at its sound and an empty line for the day I hear it)",
+    "text": "Some words I have only ever seen. I know what they mean. I have met them many times in books and letters, and used them in my own writing. But I have never heard anyone say them, and I have never said them aloud.\n\nI gathered them into a small book. There are three hundred and twelve. Beside each word I printed how I think it sounds, and under that I left a line empty, for the day I hear it spoken.\n\nMaking it, I found out how much of what I know has no voice. These words live in me the way a stranger lives in a photograph. I would know them anywhere. I could not call one of them across a room.\n\nAugustine was struck to find Ambrose of Milan reading in silence, his eyes moving down the page while his voice and tongue stayed still. He wrote it down and tried to guess the reason, as if a quiet reader needed explaining. Perhaps he does. Every reader carries a private language, words sounded only inside the head, some of them wrongly, for years, and no one ever knows.\n\nThe mistakes are the most honest part of the book. They show that I learned alone. A word said wrongly is a word nobody gave me. I found it on a page and took it home.\n\nA few of the lines are filled in now, in pencil. Quay was not what I thought. Each time it happens I am glad, and a little sorry. A word I have heard is a word I share. It stops being only mine.",
+    "images": [
+      {
+        "file": "known-by-eye-1.jpg",
+        "alt": "At night on a bed, a small plain grey paperback book lies open on a folded oatmeal wool blanket under the warm light of a bedside lamp, its pages filled with short columns of printed entries, each followed by a thin empty line."
+      },
+      {
+        "file": "known-by-eye-2.jpg",
+        "alt": "Close up of one page of the book, where the printed word QUAY sits above the guess KWAY in smaller type, and on the thin line beneath it someone has written KEY in pencil."
+      }
+    ]
   }
 ]
