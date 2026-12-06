@@ -13,3 +13,9 @@ A crisp close up photograph, straight down, of one page of a small printed paper
 ```
 
 Checks: main shot is a small plain grey paperback, palm-sized against blanket and lamp, open on a folded oatmeal wool blanket at night, columns of printed entries each followed by a thin empty line; close-up shows legible QUAY above KWAY in smaller type, KEY handwritten in pencil on the line beneath. Same grey book and paper across both shots. Relative scale right; pencil and paper look physically real.
+
+## Image 2 (close-up, used: regenerated with this tighter prompt because the first version showed readable neighbouring entries)
+
+```
+A crisp close up photograph, straight down, of part of one page of a small printed paperback dictionary, off-white paper, in soft even daylight. The frame holds a single entry and nothing else. In the upper middle of the frame: the word QUAY printed in bold black serif capitals. Directly beneath it, in smaller black serif type: KWAY. Beneath that, a thin printed black horizontal line running most of the way across the page, and sitting on that line the word KEY handwritten in soft grey pencil capitals, slightly uneven. Above the entry and below the line there is only blank paper, with at most the soft blurred edge of a neighbouring printed line at the very top or bottom edge of the frame; no other letters or words appear anywhere in the image, not even blurred ones. The paper's fine texture and the pencil's graphite sheen are visible. Square format, 1:1. No people, no hands, no pencil in frame, no logos, no brand names, no other text.
+```
