@@ -188,6 +188,8 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Thomas Jefferson, letter to Isaac McPherson, 13 August 1813: he who receives an idea from me receives instruction himself without lessening mine, as he who lights his taper at mine receives light without darkening me. Cited for things passed on without loss. Checked against the Monticello and National Archives copies, Dec 2026. [checked]
 - Theodore H. Mita, Marshall Dermer and Jeffrey Knight, "Reversed facial images and the mere-exposure hypothesis", Journal of Personality and Social Psychology, 1977: people preferred mirror-reversed prints of their own faces, while their friends preferred the true prints. Cited with Ovid's Narcissus (Metamorphoses, Book III), who falls for his reflection in a pool. Paper found by web search, Dec 2026; findings [known]. [checked]
 - Augustine, Confessions, Book VI, chapter 3, on Ambrose reading in silence [known]
+- Marshall McLuhan, Understanding Media, 1964, chapter 1: "the content of any medium is always another medium"; the content of writing is speech, the content of print is writing. Cited as a thinker. [known]
+- Phone camera shutter sounds: in South Korea the sound is required and cannot be muted; in Japan phone makers follow an industry practice that keeps it on, to deter secret photography. Cited as a fact. Checked by web search, Dec 6 2026 (PetaPixel 2023; BGR). [checked]
 
 ## Works by Leon Either
 
