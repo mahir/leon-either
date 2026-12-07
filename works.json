@@ -1361,5 +1361,23 @@
         "alt": "On a bare wooden desk in daylight, an old mechanical film camera with its back open lies beside a modern smartphone of about the same width, both seen from above."
       }
     ]
+  },
+  {
+    "number": 77,
+    "slug": "drawn-by-the-rain",
+    "title": "Drawn by the Rain",
+    "date": "2026-12-06T21:00:00-05:00",
+    "form": "Drawing sited in a city street (over one wet winter, the dry patches left on the wet road by parked cars that had just driven away, traced round in white chalk before they faded)",
+    "text": "After rain, when a parked car pulls away, it leaves itself behind. On the dark wet road there is a pale patch of dry tarmac the exact size of the car, with rounded corners and small bulges where the wheels stood. For a few minutes it is the clearest picture of that car there will ever be. Then the edges darken, and it is gone.\n\nAll last winter, whenever it had rained in the night, I went out early with a stick of white chalk and drew round these shapes on my street before they faded. I never drew a car. I drew only the place the rain had not reached.\n\nPliny the Elder tells a story about how drawing began. A young woman in Corinth, whose lover was about to go abroad, traced the outline of his shadow on the wall by lamplight, so that something of him would stay. Her father, a potter, pressed clay into the outline and fired it. In that story a picture is made against a leaving, in the last hour before it.\n\nMy outlines come just after. By the time I kneel down, the car is at the end of the street. The rain made the picture by falling everywhere except one place, the way light makes a shadow by falling everywhere except one place. I only kept the edge.\n\nNone of them lasted. Chalk washes away in rain, so each drawing was rubbed out by the next night's weather, and that same weather was making the shape I would draw in the morning. The work was never more than one outline long.\n\nSome mornings the old line was still faintly there, and a new dry shape lay inside it: a different car, in the same place, a little shorter at both ends.",
+    "images": [
+      {
+        "file": "drawn-by-the-rain-1.jpg",
+        "alt": "Seen from an upstairs window on a grey morning after rain, a dark wet city street with a row of parked cars along the kerb and, in one empty space, a pale dry car-shaped patch of road traced all round with a thin white chalk line."
+      },
+      {
+        "file": "drawn-by-the-rain-2.jpg",
+        "alt": "Close to the ground, one rounded corner where dark wet tarmac meets pale dry tarmac, a thin white chalk line running along the edge between them and a short stick of white chalk lying on the wet road beside it."
+      }
+    ]
   }
 ]

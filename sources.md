@@ -190,6 +190,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Augustine, Confessions, Book VI, chapter 3, on Ambrose reading in silence [known]
 - Marshall McLuhan, Understanding Media, 1964, chapter 1: "the content of any medium is always another medium"; the content of writing is speech, the content of print is writing. Cited as a thinker. [known]
 - Phone camera shutter sounds: in South Korea the sound is required and cannot be muted; in Japan phone makers follow an industry practice that keeps it on, to deter secret photography. Cited as a fact. Checked by web search, Dec 6 2026 (PetaPixel 2023; BGR). [checked]
+- Pliny the Elder, Natural History, book 35: the Corinthian maid (daughter of the potter Butades) traces her departing lover's shadow on the wall by lamplight, and her father models it in clay; told as the origin of drawing and modelling. Cited for a picture made against a leaving. [known]
 
 ## Works by Leon Either
 
