@@ -1,9 +1,15 @@
 # No. 077 Drawn by the Rain
 
-## Image 1 (main shot)
+## Image 1 (main shot), first try (patch dark and too long, not used)
 
 ```
 Documentary colour photograph taken looking down from a first-floor window onto a quiet residential city street on a flat grey early morning just after rain. The road surface is dark, wet, glossy black asphalt with a few shallow puddles reflecting the pale sky. Along the near kerb runs a row of ordinary parked hatchbacks and saloons in muted colours, about four in frame. In the middle of the row there is one empty parking space, and in it lies a pale grey patch of completely dry asphalt in the exact outline of a car seen from above: a rectangle about 4.3 metres long and 1.8 metres wide, the same length and width as the parked cars on either side of it, with softly rounded corners and four small bulges where the wheels stood. A thin, even white chalk line about 1 cm wide is drawn all the way round the edge of the dry patch, a few centimetres outside it. The edges of the dry patch are just starting to darken from fine drizzle. Natural, slightly cool light, crisp contemporary photograph, no glossy or staged look. Square format, 1:1. No people, no moving cars, no readable number plates, no logos, no brand names, no text, no road markings inside the dry patch.
+```
+
+## Image 1 (main shot), used
+
+```
+Documentary colour photograph taken looking down from a first-floor window onto a quiet residential city street on a flat grey early morning just after the rain has stopped. The road surface is dark, wet, glossy black asphalt with a few shallow puddles reflecting the pale sky. Along the near kerb runs a row of ordinary parked hatchbacks and saloons in muted colours, about four in frame. In the middle of the row there is one empty parking space, and in it lies a patch of completely dry asphalt in the exact outline of a car seen from above. The dry patch must be clearly much lighter than the road: pale, matt, light grey and dusty, with the same smooth asphalt texture as the rest of the road, strongly contrasting with the dark glossy wet road all around it. The dry patch is exactly the same length and width as the parked car directly next to it, no longer: about 4.3 metres long and 1.8 metres wide, with softly rounded corners and four small bulges where the wheels stood. There is about one metre of wet dark road between each end of the dry patch and the parked cars in front and behind. A thin, even white chalk line about 1 cm wide is drawn all the way round the edge of the dry patch, hugging the boundary where pale dry meets dark wet. The edges of the dry patch are just starting to darken from fine drizzle. Natural, slightly cool light, crisp contemporary photograph, no glossy or staged look. Square format, 1:1. No people, no moving cars, no readable number plates, no logos, no brand names, no text, no road markings inside the dry patch.
 ```
 
 ## Image 2 (close-up)
