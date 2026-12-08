@@ -193,6 +193,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Pliny the Elder, Natural History, book 35: the Corinthian maid (daughter of the potter Butades) traces her departing lover's shadow on the wall by lamplight, and her father models it in clay; told as the origin of drawing and modelling. Cited for a picture made against a leaving. [known]
 - Herodotus, Histories, book 2, chapter 28: the scribe of the sacred treasury of Athena at Sais says the Nile rises between two pointed mountains, Crophi and Mophi, and that King Psammetichus let down a rope many thousands of fathoms long there and found no bottom; Herodotus thought he was not speaking seriously. Cited for a source that cannot be sounded. [checked]
 - Thames Head, Trewsbury Mead, Gloucestershire: a stone marks the official source of the Thames, though the spring there is mostly dry; Seven Springs, about 11 miles north, is put forward as the true source because the river is longer from there. Cited for a beginning that is agreed on rather than found. [checked]
+- Names for the last piece left on a shared plate: in Spain "la de la vergüenza" (the one of shame); in Japanese, mostly in Kansai, enryo no katamari (the lump of reserve), the piece no one takes out of courtesy. Cited as a fact. Checked by web search, Dec 8 2026 (The Local Spain 2021; Maggie Sensei 2009). [checked]
 
 ## Works by Leon Either
 
