@@ -1487,5 +1487,23 @@
         "alt": "At floor level on the stone floor of the concourse, a single grey pigeon walks between the motionless shoes and suitcase wheels of standing travellers."
       }
     ]
+  },
+  {
+    "number": 84,
+    "slug": "just-as-short",
+    "title": "Just as Short",
+    "date": "2026-12-10T09:00:00-05:00",
+    "form": "Systems piece (a drawing: every one of the 210 equally short routes from the station to my door through a street grid of six blocks by four, each drawn in its own small square on one large sheet, the three I have walked in red)",
+    "text": "From the station to my door is ten blocks: six along, four up. The streets cross at right angles, so there is no short cut and no long way round. Any route that never turns back is exactly ten blocks. I worked out how many such routes there are. Two hundred and ten.\n\nI drew every one of them, each as a small staircase of lines in its own square, in rows across one large sheet of paper. Then I went over the ones I have actually walked in red. In eleven years of coming home, there are three.\n\nThat leaves two hundred and seven ways home, each of them as short as mine. I have not avoided them. I never decided against them. I did not know they were there to be chosen. On the first night a bus was blocking the right-hand pavement, so I turned left out of the station, and the next night my feet remembered, and that was that.\n\nSol LeWitt once set out every way the frame of a cube can be left incomplete and still read as a cube, a hundred and twenty-two of them, side by side. Laid out like that, no case looks more natural than the others. The sheet does the same to my street. It takes away the reason I thought I had.\n\nSo the red is not a choice. It is the shape of one evening, repeated until it looked like a person. Somewhere in the other two hundred and seven there is a corner, a front door, a tree, a window lit at the same hour as mine, all of it exactly as far from home, waiting for me to be late, or curious, or someone else.",
+    "images": [
+      {
+        "file": "just-as-short-1.jpg",
+        "alt": "In late afternoon light, a large sheet of white paper lies on bare wooden floorboards, covered edge to edge in rows of small square drawings of thin pencil grids, each crossed by a dark stepped line, three of the stepped lines drawn in red."
+      },
+      {
+        "file": "just-as-short-2.jpg",
+        "alt": "Close up of four of the small drawings on the sheet, each a faint pencil grid six squares wide and four high, with a black stepped line climbing from the bottom left corner to the top right corner by a different path, one of them in red."
+      }
+    ]
   }
 ]
