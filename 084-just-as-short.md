@@ -13,3 +13,9 @@ A close up photograph looking straight down at four small square pencil drawings
 ```
 
 Checks: main shot a large sheet on floorboards covered in rows of small square grid drawings, each crossed by a stepped line, exactly three in red; close-up four small drawings, each grid six squares wide and four high, a stepped line from bottom left to top right by a different path, one in red. Relative scale right (each small drawing small against the sheet and floorboards); paper and pencil physically real, not AI-smooth.
+
+## Image 2 retry (used; first close-up had two identical paths)
+
+```
+A close up photograph looking straight down at four small square pencil drawings on white drawing paper, arranged two by two with a small gap between them, filling the frame. Each square contains a faint, thin grey pencil grid exactly six small cells wide and four small cells high. In each square a darker line climbs from the bottom left corner of the grid to the top right corner, moving only right and up along the grid lines in right-angled steps, and every one of the four lines must follow a different path, exactly as follows. Top left square, black: right one cell, up one, right two, up one, right two, up one, right one, up one. Top right square, bright red pencil: right one cell, up two, right three, up one, right two, up one. Bottom left square, black: right three cells, up one, right one, up one, right one, up one, right one, up one. Bottom right square, black: up two cells first along the left edge, then right four, up one, right two, up one. Only the top right line is red; the other three are black graphite pencil. The paper has a slight visible tooth, the graphite has a faint sheen and slight smudging, and the pencil lines are a little uneven in weight, clearly drawn by hand with a ruler on real paper. Soft, even daylight, sharp focus. Square format, 1:1. No people, no hands, no logos, no brand names, no writing, letters or numbers anywhere.
+```
