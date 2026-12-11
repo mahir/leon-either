@@ -197,6 +197,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Thames Head, Trewsbury Mead, Gloucestershire: a stone marks the official source of the Thames, though the spring there is mostly dry; Seven Springs, about 11 miles north, is put forward as the true source because the river is longer from there. Cited for a beginning that is agreed on rather than found. [checked]
 - Names for the last piece left on a shared plate: in Spain "la de la vergüenza" (the one of shame); in Japanese, mostly in Kansai, enryo no katamari (the lump of reserve), the piece no one takes out of courtesy. Cited as a fact. Checked by web search, Dec 8 2026 (The Local Spain 2021; Maggie Sensei 2009). [checked]
 - Charles Darwin, The Origin of Species, 1859, chapter on geographical distribution: he took three tablespoons of mud from the edge of a little pond in February, kept it covered in his study for six months and counted 537 plants that came up, as evidence that wading birds carry seeds on their feet. Cited as a fact. Checked by the routine run on darwin-online.org.uk, Dec 8 2026. [checked]
+- J. L. Austin, How to Do Things with Words, the William James Lectures given at Harvard in 1955, published 1962: some utterances do things rather than describe them (performatives), and apologising is one; when such an act goes wrong it is either a misfire, where the act does not come off at all, or an abuse, where it is done but hollow, as in an apology made without feeling sorry. Cited as a philosopher. [known]
 
 ## Works by Leon Either
 
