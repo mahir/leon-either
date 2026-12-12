@@ -1541,5 +1541,23 @@
         "alt": "At night in the rain, a cash machine set into a brick wall glows above a wet pavement, its blue screen showing the single word SORRY in white capitals."
       }
     ]
+  },
+  {
+    "number": 87,
+    "slug": "only-the-waiting",
+    "title": "Only the Waiting",
+    "date": "2026-12-11T21:00:00-05:00",
+    "form": "Photograph (a series: eleven hour-long exposures of the busiest places in a city, in which the crowds vanish and only the people who stayed still appear)",
+    "text": "I left a camera open for an hour in eleven of the busiest places in my city: a station forecourt, a market street on a Saturday, a bridge at rush hour, the square outside a hospital. Each picture took the whole hour to make.\n\nIn every one, the crowd is gone. Thousands of people crossed in front of the lens, and none of them stayed in one place long enough to leave more than a faint grey breath on the stones. The buses are gone. The pigeons are gone. The busiest places I know came out as empty as a street at dawn.\n\nBut not quite empty. On the bridge there is a man who sold roasted chestnuts from a cart all afternoon. Outside the hospital there is a woman on a bench, waiting for someone, sharp from her shoes to her hat. In the market, a busker with his case open at his feet. In two of them, someone asleep in a doorway under a blanket: the stillest people in the city, and the clearest.\n\nIn 1838 Louis Daguerre photographed the Boulevard du Temple in Paris. His plate needed several minutes, so the carriages and the people walking left no trace, and the street looks deserted. Except for one man at a corner who had stopped to have his boots polished. He stood still long enough, and became the first person a photograph ever kept.\n\nThe rule has not changed since. The camera does not keep the important, or the hurried, or the many. It keeps whoever stays. A city spends all day looking past the people who wait in it. Given an hour, a lens looks at no one else.\n\nI stood next to the camera for each of those hours. I am in none of them. It was cold, and I kept moving.",
+    "images": [
+      {
+        "file": "only-the-waiting-1.jpg",
+        "alt": "An hour-long photograph of a wide stone bridge on an overcast winter afternoon, empty except for faint grey blurs where crowds passed, and one sharp figure of a man standing still beside a small chestnut cart with a glowing brazier."
+      },
+      {
+        "file": "only-the-waiting-2.jpg",
+        "alt": "An hour-long photograph of a paved square outside a hospital entrance, where faint see-through streaks mark people who passed and a woman in a dark coat and hat sits perfectly sharp on a wooden bench, a handbag on her knees."
+      }
+    ]
   }
 ]
