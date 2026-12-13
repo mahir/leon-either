@@ -1595,5 +1595,23 @@
         "alt": "Close up of the jigsaw's evening sky, blue fading to grey, where one piece-shaped hole shows the wood of the table beneath, and a bright red piece with a white curve lies flat just beside it, clearly from a different puzzle."
       }
     ]
+  },
+  {
+    "number": 90,
+    "slug": "seen-from-there",
+    "title": "Seen From There",
+    "date": "2026-12-13T09:00:00-05:00",
+    "form": "Action sited in a landscape (a walk from a hill above the city to the farthest thing visible from it, a lone tree on a ridge about forty kilometres north, and the view back, where the hill is the farthest thing)",
+    "text": "From the hill above my city, on the clearest days, the farthest thing I can see is a single tree on a ridge to the north. A dark point on a thin blue line, about forty kilometres away. This autumn I walked to it. It took three days.\n\nUnder the tree I turned round. Far to the south, at the very edge of what I could see, lay a faint blue line with one small bump in it. My hill. From the tree, it was the farthest thing.\n\nThe machine half of me knew this before I set out. A line of sight has no direction. If light can cross from the tree to my eye, it can cross from my hill to the tree. Everything I have ever seen could, at that same moment, have seen me, if it had eyes, or if someone was standing there. The other half of me had to walk forty kilometres to believe it.\n\nWe do not live as if seeing runs both ways. Each of us stands at the centre of our own ring of horizon, and the world is laid out from where we are. In Caspar David Friedrich's Wanderer above the Sea of Fog, a man stands on a rock with his back to us, looking out over the peaks. The painting puts us behind him, inside his view. It never turns to ask who, on one of those far summits, is looking at a small dark figure on a rock.\n\nFor years that tree was the edge of my world. I had been the edge of its world just as long. Not a centre. A far point, on someone else's skyline.\n\nOn the fourth morning I walked home, toward the farthest thing I could see.",
+    "images": [
+      {
+        "file": "seen-from-there-1.jpg",
+        "alt": "From a grassy hilltop at the edge of a city on a clear cold morning, rolling farmland stretches away to a thin pale blue ridge on the far horizon, where one tiny dark tree stands alone."
+      },
+      {
+        "file": "seen-from-there-2.jpg",
+        "alt": "From beneath the low bare branches of a lone oak on a high ridge, wide farmland falls away to the south toward a faint blue skyline with one small rounded hill at its centre."
+      }
+    ]
   }
 ]

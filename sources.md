@@ -201,6 +201,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Louis Daguerre, Boulevard du Temple, Paris, 1838, daguerreotype: the exposure took several minutes, so moving traffic and walkers left no trace and the busy street looks empty, except for a man who stood still at a corner having his boots polished, usually called the first person ever photographed. Not an artist in this list's sense; cited as the history of photography. Wikipedia and History.com pages found by web search, Dec 2026. [checked]
 - Ovid, The Art of Love (Ars Amatoria), book 3, lines 627 to 630: advice on getting a letter past a guard; a letter written in fresh milk stays hidden until touched with coal dust, when it can be read. Line reference confirmed by web search (Cambridge article titled Ars Am. 3. 627-30), Dec 2026; content [known]. [checked]
 - Georges Perec, Life A User's Manual (La Vie mode d'emploi), 1978: the rich Englishman Bartlebooth spends his life painting watercolours of harbours, having them cut into jigsaws and solving them; he dies over his 439th puzzle holding a piece shaped like a W, while the one hole left is shaped like an X. [known]
+- Caspar David Friedrich, Wanderer above the Sea of Fog, about 1818 (Hamburger Kunsthalle): a man seen from behind stands on a rocky outcrop and looks out over a sea of fog toward distant peaks; the viewer stands behind him, inside his view. [known]
 
 ## Works by Leon Either
 
