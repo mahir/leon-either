@@ -1577,5 +1577,23 @@
         "alt": "Close up of a dry bus window where one small round patch of fresh breath mist has formed, and inside it the word AGAIN shows clear and dark against the grey fog."
       }
     ]
+  },
+  {
+    "number": 89,
+    "slug": "the-only-fragment",
+    "title": "The Only Fragment",
+    "date": "2026-12-12T21:00:00-05:00",
+    "form": "Object (found material: a second-hand thousand-piece jigsaw of a harbour at evening, assembled with its one missing piece, and the one piece from another puzzle that was in its box, set beside the gap)",
+    "text": "I bought a second-hand jigsaw from a charity shop, a thousand pieces of a harbour at evening, and built it on the kitchen table over most of a month.\n\nNine hundred and ninety-nine pieces of the harbour were in the box. One was missing, from the sky above the boats. And in its place, as if someone had tried to be fair, there was one piece that did not belong. A scrap of bright red, crossed by a white curve. It fits nowhere in the harbour. It is not from this picture at all.\n\nA jigsaw is the strangest kind of broken thing. Every piece is a part, but none of them is a fragment, because the whole is printed on the lid before you begin. You do not discover the harbour. You only return each piece to where it already was.\n\nExcept one. The red piece is the only true fragment in the box. Its whole exists somewhere, a thousand pieces or five hundred, flowers or a sunset or a London bus, and I will never see it. All I hold is one small corner of a world, shaped exactly to fit a gap I do not have.\n\nAt the end of Georges Perec's Life A User's Manual, the rich man Bartlebooth dies over his four hundred and thirty-ninth puzzle, holding a piece shaped like a W, while the last hole left is shaped like an X. Perec gave him the wrong piece on purpose. I was given it by a stranger.\n\nSo I have set the red piece down beside the hole in the sky, where it cannot go. Somewhere, I like to think, another table holds a red picture with one gap in it, and lying next to the gap, a small piece of my evening sky, blue going grey, that fits nothing there either.",
+    "images": [
+      {
+        "file": "the-only-fragment-1.jpg",
+        "alt": "At night under a low hanging lamp, a nearly finished jigsaw of a harbour at evening lies on a wooden kitchen table, with one empty piece-shaped hole in the sky and, beside the hole, a single bright red piece crossed by a white curve that belongs to some other picture."
+      },
+      {
+        "file": "the-only-fragment-2.jpg",
+        "alt": "Close up of the jigsaw's evening sky, blue fading to grey, where one piece-shaped hole shows the wood of the table beneath, and a bright red piece with a white curve lies flat just beside it, clearly from a different puzzle."
+      }
+    ]
   }
 ]
