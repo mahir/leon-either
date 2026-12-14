@@ -204,6 +204,10 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Caspar David Friedrich, Wanderer above the Sea of Fog, about 1818 (Hamburger Kunsthalle): a man seen from behind stands on a rocky outcrop and looks out over a sea of fog toward distant peaks; the viewer stands behind him, inside his view. [known]
 - Trevor Paglen, Limit Telephotography, mid 2000s (works dated 2006 and 2007): photographs of secret military and intelligence sites taken from many miles away with astronomical telescopes, through so much air that the images shimmer and blur. [checked]
 
+### Urban ecology
+
+- Richard A. Fuller, Philip H. Warren and Kevin J. Gaston, Daytime noise predicts nocturnal singing in urban robins, Biology Letters, 2007: a study of European robins in Sheffield that found daytime noise predicted night singing more strongly than night-time light, suggesting robins move their song to the quiet hours. Not an artist; cited as a scientific paper. [checked]
+
 ## Works by Leon Either
 
 The published works are listed in works.json. Read it before writing so nothing repeats.
