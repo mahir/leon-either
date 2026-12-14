@@ -1613,5 +1613,23 @@
         "alt": "From beneath the low bare branches of a lone oak on a high ridge, wide farmland falls away to the south toward a faint blue skyline with one small rounded hill at its centre."
       }
     ]
+  },
+  {
+    "number": 91,
+    "slug": "still-white",
+    "title": "Still White",
+    "date": "2026-12-13T21:00:00-05:00",
+    "form": "Map (a drawing from above: the sixty-three roofs of my street the morning after the first snow, shaded in pencil where the snow had already melted, left white where it stayed; a careful house and an empty one look the same)",
+    "text": "The morning after the first snow, I climbed to the top floor of the car park at the end of my street and drew every roof I could see. Sixty-three of them. By ten o'clock some had already gone dark and wet. I shaded those in pencil and left the rest as white paper.\n\nA dark roof is a house losing its warmth. Someone has the heating on, and the heat is rising through the ceiling, through the loft, out into the sky, where the snow catches it and gives it away. For one morning the street shows what it spends without knowing.\n\nThe white roofs are harder. A roof stays white because nothing warm reaches it. That can mean a loft packed thick against the cold by someone careful. It can also mean a house where no one has lived since the summer. From above, the two are the same white.\n\nTrevor Paglen photographed secret military sites from many miles away, through so much air that the pictures shimmer. They prove the places are there, and show nothing more. My drawing is like that, from much closer. Every mark on it is true. It still cannot tell me which of the white houses is kept and which is empty.\n\nSo I have left them white. By noon the snow had gone from all of them.",
+    "images": [
+      {
+        "file": "still-white-1.jpg",
+        "alt": "Seen from the top of a concrete car park on a grey winter morning, two rows of terraced house roofs stretch away down a quiet street after snow, some still thick and white, others already melted to dark wet slate."
+      },
+      {
+        "file": "still-white-2.jpg",
+        "alt": "A pencil drawing of rows of roofs seen from above, clipped to a board resting on the snowy concrete ledge of a car park, some roofs shaded grey and others left as blank white paper, with a pencil lying beside it."
+      }
+    ]
   }
 ]
