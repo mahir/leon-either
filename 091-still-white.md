@@ -1,0 +1,15 @@
+# No. 091 Still White
+
+## Image 1 (main shot)
+
+```
+A documentary colour photograph taken from the top open deck of a plain concrete multistorey car park on a grey, still winter morning, looking down and along an ordinary residential street of two-storey brick terraced houses. Two long rows of pitched slate roofs run away from the camera on either side of the street, with chimney stacks between them. A light, even layer of fresh snow, about 3 cm deep, lies on roughly two thirds of the roofs, smooth and white. The other roofs, scattered irregularly along both rows with no pattern, have already melted clear and show dark grey wet slate, glistening slightly, sometimes with a thin white rim of snow left along the gutter. Neighbouring roofs differ: a white roof can sit directly beside a dark wet one. The street below has thin slush on the road, a few parked cars with snow on their roofs, bare small trees. The car park's grey concrete parapet with a little snow on top runs along the bottom edge of the frame. Flat, soft overcast light, cool colour, high angle about 15 metres above street level, ordinary realistic scale: each house front about 5 metres wide, roofs in proportion to parked cars. Looks like a careful contemporary documentary photograph, not glossy. Square format, 1:1. No people, no logos, no brand names, no text, no signs, no number plates readable.
+```
+
+## Image 2 (close-up)
+
+```
+A close documentary colour photograph of a pencil drawing on a sheet of white cartridge paper, about A3 size, held by a plain metal clip to a hardboard drawing board. The board rests flat on top of a wide grey concrete parapet ledge of a car park, the ledge dusted with a thin layer of fresh snow around the board's edges. The drawing is a simple, careful plan seen from above of two long rows of terraced house roofs along a street: each roof is a small rectangle outlined in thin graphite lines, about 3 cm wide on the paper, with small squares for chimney stacks. About a third of the rectangles, scattered irregularly, are shaded in soft even grey pencil hatching; the rest are left blank white paper inside their outlines. One ordinary hexagonal wooden pencil, about 18 cm long, natural wood with a sharpened graphite tip, lies on the paper near the bottom edge, clearly much shorter than the sheet is wide. A few snowflakes rest on the paper. Grey overcast winter morning light, slightly blue, no harsh shadows. Camera looks down at about 60 degrees, the whole drawing in frame with a strip of snowy concrete around it. Realistic paper texture and slight curl at one corner. Square format, 1:1. No people, no hands, no logos, no brand names, no writing or labels on the drawing, no other text.
+```
+
+Checks: main shot terraced house roofs seen from above a car park, a clear mix of white snowy roofs and dark wet melted ones, scattered with no pattern; close-up pencil drawing of roofs from above, some shaded grey and some left blank white, clipped to a board on a snowy concrete ledge with a pencil beside it. Board, pencil and ledge sized realistically. Paper, concrete, snow and slate physically real, not glossy.
