@@ -1649,5 +1649,23 @@
         "alt": "Close up of a robin at night on a thin bare twig in white lamplight, its orange breast puffed out and its beak open in song, against a dark blurred background."
       }
     ]
+  },
+  {
+    "number": 93,
+    "slug": "asked-for",
+    "title": "Asked For",
+    "date": "2026-12-14T21:00:00-05:00",
+    "form": "Social or institutional piece (an action within a public library: one forgotten book on the mosses of the county, borrowed once a year for three weeks and returned unread, so the records keep it from being cleared out)",
+    "text": "In the basement stacks of my local library there is a book on the mosses of the county. When I first found it, the last date stamped inside the back cover was nine years old. Libraries clear out the books that no one asks for. Shelves are not endless, and a book nobody borrows is a book the catalogue cannot tell apart from a book nobody needs.\n\nSo once a year I borrow it. I keep it for three weeks and bring it back. I have never read past the title page.\n\nTo the library's records I am its one devoted reader. The system can count a loan. It cannot tell a loan from a reading, and it does not try. All it asks is that someone, now and then, wants the book enough to carry it out of the door. I give it that. A small, regular, empty wanting.\n\nI do not read it because I am not the one it is for. Someone will come down those stairs one day with a question about moss, or about nothing, and put a hand on that green spine. I do not know who. I am only keeping the place open until they arrive, the way you might keep paying the rent on a room for a guest who has not written.\n\nA Latin grammarian, Terentianus Maurus, wrote that books have their fates, and that each one's fate depends on the grasp of its reader. He did not count on a borrower with no grasp at all, only a date. This book's fate, for now, is to wait on the shelf because it was seen to leave it.\n\nIs that a reader? I think it may be the oldest kind. Someone who holds a thing in trust, unopened, for someone else.",
+    "images": [
+      {
+        "file": "asked-for-1.jpg",
+        "alt": "In the grey metal stacks of a library basement under fluorescent light, a row of faded cloth-bound books with one green book pulled a few centimetres out from the rest."
+      },
+      {
+        "file": "asked-for-2.jpg",
+        "alt": "Close up of the inside back cover of an old green library book lying open on a wooden desk, its paper date label carrying a short column of faded stamped dates, with a printed loan receipt tucked against it."
+      }
+    ]
   }
 ]

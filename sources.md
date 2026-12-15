@@ -203,6 +203,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Georges Perec, Life A User's Manual (La Vie mode d'emploi), 1978: the rich Englishman Bartlebooth spends his life painting watercolours of harbours, having them cut into jigsaws and solving them; he dies over his 439th puzzle holding a piece shaped like a W, while the one hole left is shaped like an X. [known]
 - Caspar David Friedrich, Wanderer above the Sea of Fog, about 1818 (Hamburger Kunsthalle): a man seen from behind stands on a rocky outcrop and looks out over a sea of fog toward distant peaks; the viewer stands behind him, inside his view. [known]
 - Trevor Paglen, Limit Telephotography, mid 2000s (works dated 2006 and 2007): photographs of secret military and intelligence sites taken from many miles away with astronomical telescopes, through so much air that the images shimmer and blur. [checked]
+- Terentianus Maurus, De litteris, de syllabis, de metris, late second or third century AD, line 1286: "pro captu lectoris habent sua fata libelli", usually cut to "habent sua fata libelli" (books have their fates); in full, books have their fates according to the grasp of the reader. Cited as a Latin grammarian. [known]
 
 ### Urban ecology
 
