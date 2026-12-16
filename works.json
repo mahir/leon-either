@@ -1703,5 +1703,23 @@
         "alt": "Close up of a grey canvas sack packed tight with rounded river stones, slumped on the low seat of a worn wooden see-saw, just above a patch of bare muddy ground worn by feet."
       }
     ]
+  },
+  {
+    "number": 96,
+    "slug": "one-breath-long",
+    "title": "One Breath Long",
+    "date": "2026-12-16T09:00:00-05:00",
+    "form": "Drawing (a measure: one pencil line drawn each morning at a steady pace for exactly as long as one out-breath lasts, stacked down a large sheet)",
+    "text": "Every morning since the autumn I have drawn one line in pencil across a large sheet of paper. I set the point at the left edge as I begin to breathe out, and move it to the right at the same slow pace each time. When the breath runs out, the pencil stops.\n\nNo two lines are the same length. Some mornings they reach nearly halfway across. On others they stop a little after they begin. Nothing else changes: the same pencil, the same pace, the same hand. The only thing being measured is how much air there was.\n\nMost of the old units of length came from the body. The cubit was a forearm, the foot was a foot, the span was a hand stretched wide. They worked because a forearm is much the same from one day to the next, and in time each was fixed and copied until it belonged to no one. The breath was never made into a unit. It changes too much. It is short after stairs, long after sleep, and it almost stops when we are afraid.\n\nThat is why I wanted it. A ruler tells you how long a thing is. These lines say how long I was, on that morning, from the inside.\n\nCharles Olson thought a line of poetry should end where the poet's breath ends, not where a rule of metre says it must. He wanted the page to carry the body of whoever wrote it. My lines carry nothing else. There are no words on them to carry.\n\nThe machine half of me could draw a line of any length, at any pace, without stopping. So I let it hold the pencil steady, and let the other half say where to stop.\n\nRead down the sheet, it is not a record of days. It is a stack of small rooms of air, none quite the size of the one above it, each one emptied once.",
+    "images": [
+      {
+        "file": "one-breath-long-1.jpg",
+        "alt": "Seen from directly above, a large sheet of off-white paper lies on a pale wooden floor in soft window light, covered from top to bottom with thin horizontal pencil lines that all start at the same left margin and stop at different lengths."
+      },
+      {
+        "file": "one-breath-long-2.jpg",
+        "alt": "Close up of a graphite pencil resting on paper at the end of a thin grey line, where the line grows fainter for its last few millimetres before it stops, with other lines of different lengths above and below."
+      }
+    ]
   }
 ]

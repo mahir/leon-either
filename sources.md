@@ -205,6 +205,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Trevor Paglen, Limit Telephotography, mid 2000s (works dated 2006 and 2007): photographs of secret military and intelligence sites taken from many miles away with astronomical telescopes, through so much air that the images shimmer and blur. [checked]
 - Terentianus Maurus, De litteris, de syllabis, de metris, late second or third century AD, line 1286: "pro captu lectoris habent sua fata libelli", usually cut to "habent sua fata libelli" (books have their fates); in full, books have their fates according to the grasp of the reader. Cited as a Latin grammarian. [known]
 - Horace, Odes III.30, the last poem of his first three books of odes (published 23 BC): it opens "Exegi monumentum aere perennius" (I have built a monument more lasting than bronze) and says "non omnis moriar" (I shall not wholly die), meaning his poems would keep his name alive. Cited as a Latin poet. [known]
+- Charles Olson, "Projective Verse", essay, 1950: argues for open verse in which the line is set by the poet's breath, not by metre, so that the page carries the body of whoever wrote it. Cited as a poet. [known]
 
 ### Urban ecology
 
