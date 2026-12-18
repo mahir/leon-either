@@ -1775,5 +1775,23 @@
         "alt": "Seen from directly above, the rim of a terracotta pot holding a straight basil plant, with four small pencil ticks spaced evenly around the rim."
       }
     ]
+  },
+  {
+    "number": 100,
+    "slug": "held-up",
+    "title": "Held Up",
+    "date": "2026-12-18T09:00:00-05:00",
+    "form": "Performance (an action sited in a field: on a windless, foggy December day, a kite held up above my head from morning until dusk, ready for a wind that never came)",
+    "text": "On a day in December with no wind at all, I walked out into a flat field, let out a few metres of line, and held a kite up above my head. I held it there from ten in the morning until the light went. The fog never moved. The kite never flew.\n\nA kite is half a machine. Its frame, its cloth, its tail and its line are all made, and made with care. The other half is weather. Until the wind arrives there is no kite, only the parts of one, and someone holding them up.\n\nSo that was all I could do: be the half that was ready. Arms up, face turned toward where the wind usually comes from, the line hanging loose. My shoulders ached by noon. By the afternoon, holding it up had stopped feeling like effort and started to feel like a question, asked with the whole body and not with words.\n\nSimone Weil wrote that attention is a kind of waiting. Not straining after what you want, but making yourself empty and ready, so that it can come to you. She was writing about students at their desks, and about prayer. I think she would have understood the kite.\n\nWe tend to judge a day by what happened in it. Nothing happened in this one. And yet I was never more prepared for anything.\n\nAt dusk I wound the line back onto its reel. Somewhere, I suppose, the wind I had been ready for was blowing across another field.",
+    "images": [
+      {
+        "file": "held-up-1.jpg",
+        "alt": "In a flat frosted field under thick still fog, a person in a dark coat, seen from behind, holds a plain red kite up above their head with both hands, its long tail hanging straight down."
+      },
+      {
+        "file": "held-up-2.jpg",
+        "alt": "Close up of a wooden kite reel lying on frosted grass, wound with white line, a loose loop of slack line curling off it across the grass."
+      }
+    ]
   }
 ]

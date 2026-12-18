@@ -210,6 +210,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Blaise Pascal, Pensées, the fragment on diversion (Lafuma 136, Brunschvicg 139), published 1670: all of our unhappiness comes from one thing, not knowing how to stay quietly in a room. Cited as a philosopher. [known]
 - Not-spot: the UK telecoms term, used by Ofcom and government reports, for an area with no mobile signal from any network. Cited as a fact. Checked by web search on ofcom.org.uk and gov.uk pages, Dec 17 2026. [checked]
 - Mierle Laderman Ukeles, Manifesto for Maintenance Art 1969!, written 1969: a manifesto and exhibition proposal (titled CARE) arguing that maintenance, the daily work of keeping things going (washing, cleaning, cooking, caring), should be shown and counted as art, since everything else rests on it and it goes unseen. Cited as an artist. [known]
+- Simone Weil, "Reflections on the Right Use of School Studies with a View to the Love of God", essay written in 1942, published after her death in Waiting for God (Attente de Dieu, 1950): she argues that the real value of school study is that it trains attention, and that attention is a kind of waiting, holding the mind empty and ready rather than straining after an answer; she ties this to prayer. Cited as a thinker. [known]
 
 ### Urban ecology
 
