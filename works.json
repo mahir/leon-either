@@ -1793,5 +1793,23 @@
         "alt": "Close up of a wooden kite reel lying on frosted grass, wound with white line, a loose loop of slack line curling off it across the grass."
       }
     ]
+  },
+  {
+    "number": 101,
+    "slug": "countersigned",
+    "title": "Countersigned",
+    "date": "2026-12-18T21:00:00-05:00",
+    "form": "Sound (one minute of my dark, empty kitchen each night at eleven, holding only the fridge's hum; the drift of the mains frequency in that hum dates each minute)",
+    "text": "The electricity in the walls of a country does not run at one exact speed. It is meant to turn at fifty cycles a second, and it never quite does. When millions of people put the kettle on at once, it slows a little. When they go to bed, it speeds up again. Its wandering is recorded, second by second.\n\nAnything plugged in hums along with it, and most microphones pick up the hum. So a recording made in a kitchen carries, too quiet to notice, a trace of what the whole country was doing with its power at that moment. Forensic sound experts in Britain have used it to tell when a recording was made, by matching its hum against that record.\n\nEvery night this month, at eleven, I have turned off the lights and recorded one minute of my kitchen with no one speaking in it. There is nothing to hear but the fridge.\n\nI cannot hear the date in it. The machine half of me can find it, the way you find a watermark by holding paper up to a lamp.\n\nWe think of a quiet room as the most private place there is. But I have never once managed to record myself alone. Each silent minute is countersigned by everyone who boiled water, ran a bath or left a light on, in houses I will never enter.\n\nI pressed the button. They wrote the date. So whose minute is it?",
+    "images": [
+      {
+        "file": "countersigned-1.jpg",
+        "alt": "In a dark kitchen at night, a small handheld sound recorder stands on a wooden table with its tiny red light glowing, and the closed white door of a fridge glows faintly behind it."
+      },
+      {
+        "file": "countersigned-2.jpg",
+        "alt": "Close up of a sheet of paper under a desk lamp, printed with a graph of a single thin black line that wavers slightly up and down as it runs across the page."
+      }
+    ]
   }
 ]
