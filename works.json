@@ -1847,5 +1847,23 @@
         "alt": "A narrow home hallway in warm evening lamplight, where three framed black and white landscape prints and a small wooden shelf beneath them all tilt by the same slight angle, with a glass marble resting at the lower right end of the shelf."
       }
     ]
+  },
+  {
+    "number": 104,
+    "slug": "no-further-south",
+    "title": "No Further South",
+    "date": "2026-12-20T09:00:00-05:00",
+    "form": "Observation sited outdoors (a record: fourteen dawns at one wooden post above an estuary around the winter solstice, watching the sunrise stop in one gap in the reeds and turn back; a notch cut in the post marks the gap)",
+    "text": "All autumn the sun comes up a little further south each morning. From a bench above the estuary I watched it walk along the far shore, past the grain silo, past the church, past the last of the poplars, until in the middle of December it reached a gap in the reeds and stopped.\n\nFor fourteen mornings I went back to the same post at dawn. Nine were cloudy. On the other five the sun came up in the same gap, as near as I could tell in the same place, never more than half its own width away. Then, without any one morning on which it happened, it began to come back.\n\nThe old word for this is solstice, from the Latin for the sun standing still. It does not stand still, of course. It slows, the way a stone thrown up slows at the top of its climb, where for a moment it is not rising and not yet falling.\n\nZeno of Elea argued that a flying arrow is at rest, because at any single instant it fills one place and is not moving in it. People have been answering him for two and a half thousand years. Standing at the post I understood the trouble. You cannot catch a turn on any one morning. Each morning only shows a place. The turn lives in the space between mornings, and you see it later, looking back, once the sun is already somewhere else.\n\nMost of the turns in a life are like that. Nobody is there when they happen, not even the person they happen to.\n\nI cut a notch in the top of the post to mark the gap. In June the sun will rise far to the left of it, over the silo, and the notch will point at nothing but reeds.",
+    "images": [
+      {
+        "file": "no-further-south-1.jpg",
+        "alt": "At dawn in midwinter, a low sun sits just above the far shore of a wide, flat estuary, framed in a narrow gap in a long line of reeds, with a weathered wooden post standing in frosted grass in the foreground."
+      },
+      {
+        "file": "no-further-south-2.jpg",
+        "alt": "Close up of the grey, frosted top of a weathered wooden post with a small fresh V-shaped notch cut into it, a pale low sun blurred in the distance behind."
+      }
+    ]
   }
 ]
