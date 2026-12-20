@@ -214,6 +214,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Simone Weil, "Reflections on the Right Use of School Studies with a View to the Love of God", essay written in 1942, published after her death in Waiting for God (Attente de Dieu, 1950): she argues that the real value of school study is that it trains attention, and that attention is a kind of waiting, holding the mind empty and ready rather than straining after an answer; she ties this to prayer. Cited as a thinker. [known]
 - Ferdinand de Saussure, Course in General Linguistics (Cours de linguistique generale), 1916, put together by his students from his Geneva lectures: the linguistic sign joins not a thing and a name but a concept and a sound-image, and the sound-image is not the material sound but its psychological imprint, the impression it makes on the senses. Cited as a linguist. [known]
 - Misle: readers who met "misled" only in print often took it for the past tense of a verb "to misle" and said it "mizzled"; the error is collected in discussions of words learned from books, such as the American Dialect Society list (Dec 2000) and Visual Thesaurus's "What's a Misle?". Cited as a fact. Checked by web search, Dec 19 2026. [checked]
+- Ludwig Wittgenstein, Philosophical Investigations, 1953, section 50: there is one thing of which one can say neither that it is one metre long nor that it is not, the standard metre in Paris, because it serves as the sample against which lengths are measured. Cited as a philosopher. [known]
 
 ### Urban ecology
 
