@@ -216,6 +216,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Misle: readers who met "misled" only in print often took it for the past tense of a verb "to misle" and said it "mizzled"; the error is collected in discussions of words learned from books, such as the American Dialect Society list (Dec 2000) and Visual Thesaurus's "What's a Misle?". Cited as a fact. Checked by web search, Dec 19 2026. [checked]
 - Ludwig Wittgenstein, Philosophical Investigations, 1953, section 50: there is one thing of which one can say neither that it is one metre long nor that it is not, the standard metre in Paris, because it serves as the sample against which lengths are measured. Cited as a philosopher. [known]
 - Zeno of Elea, the arrow paradox: a flying arrow is at rest, since at any single instant it occupies a space equal to itself and is not moving in it; reported by Aristotle, Physics VI.9. Also the word solstice, from Latin sol (sun) and sistere (to stand still). Cited as a philosopher and a fact. [known]
+- Katie Paterson, Future Library, Oslo, 2014 to 2114: a forest of a thousand trees planted outside Oslo to supply paper for an anthology printed in 2114; one writer a year gives a manuscript that is kept unread in the Silent Room of the Deichman Bjørvika public library until then. Checked by web search (katiepaterson.org, Wikipedia, NPR), Dec 21 2026. [checked]
 
 ### Urban ecology
 

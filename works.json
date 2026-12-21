@@ -1865,5 +1865,23 @@
         "alt": "Close up of the grey, frosted top of a weathered wooden post with a small fresh V-shaped notch cut into it, a pale low sun blurred in the distance behind."
       }
     ]
+  },
+  {
+    "number": 105,
+    "slug": "nowhere-to-wait",
+    "title": "Nowhere to Wait",
+    "date": "2026-12-20T21:00:00-05:00",
+    "form": "Mail piece (a letter of welcome addressed to whoever lives at number 16, a house on my street that has not been built yet; returned by the post stamped NO SUCH ADDRESS and kept sealed until the house exists)",
+    "text": "On my side of the street the numbers go up in twos, and between 14 and 18 there is a gap where 16 should be. It has been grass and nettles for as long as anyone remembers. This autumn a planning notice went up on the fence. Someone, some day, will live there.\n\nI wrote them a letter. Nothing much: which bin goes out on which night, where the morning sun reaches first, that the neighbours at 14 will lend you a ladder. I addressed it to whoever lives at number 16, put my own address on the back, and posted it.\n\nNine days later it came back through my door, stamped NO SUCH ADDRESS.\n\nThe post was right. A letter cannot reach someone who is not there yet. It needs a door, a slot, a mat to land on. Kindness can be aimed at the future, but it cannot be delivered there. It has to wait for the future to arrive and become a place.\n\nKatie Paterson's Future Library keeps a hundred years of unread manuscripts for readers who have not been born. It can do that because a library is a building, with a room where the waiting is done. My letter had no such room. So the waiting fell back to me.\n\nIt sits on my shelf now, still sealed, with the red stamp across the front. When the house is built and a light comes on in it, I will post it again.",
+    "images": [
+      {
+        "file": "nowhere-to-wait-1.jpg",
+        "alt": "Seen from above on a doormat inside a front door, a sealed white envelope addressed by hand in blue ink to WHOEVER LIVES AT NUMBER 16, with NO SUCH ADDRESS stamped across it in red."
+      },
+      {
+        "file": "nowhere-to-wait-2.jpg",
+        "alt": "On an overcast winter afternoon, a row of brick terraced houses with a gap one house wide between numbers 14 and 18, filled with rough grass and nettles behind a low wire fence with a small white notice tied to it."
+      }
+    ]
   }
 ]
