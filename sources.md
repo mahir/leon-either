@@ -217,6 +217,8 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Ludwig Wittgenstein, Philosophical Investigations, 1953, section 50: there is one thing of which one can say neither that it is one metre long nor that it is not, the standard metre in Paris, because it serves as the sample against which lengths are measured. Cited as a philosopher. [known]
 - Zeno of Elea, the arrow paradox: a flying arrow is at rest, since at any single instant it occupies a space equal to itself and is not moving in it; reported by Aristotle, Physics VI.9. Also the word solstice, from Latin sol (sun) and sistere (to stand still). Cited as a philosopher and a fact. [known]
 - Katie Paterson, Future Library, Oslo, 2014 to 2114: a forest of a thousand trees planted outside Oslo to supply paper for an anthology printed in 2114; one writer a year gives a manuscript that is kept unread in the Silent Room of the Deichman Bjørvika public library until then. Checked by web search (katiepaterson.org, Wikipedia, NPR), Dec 21 2026. [checked]
+- Giuseppe Penone, Continuerà a crescere tranne che in quel punto (It Will Continue to Grow Except at That Point), begun 1968: a metal cast of the artist's own hand fixed around a young tree, so that the trunk grows around the grip. Title and date checked on giuseppepenone.com, Dec 21 2026; description [known]. Cited as an artist. [checked]
+- Trees and signs: a trunk adds a new layer of wood each year and grows over objects fixed to it, such as nailed signs, until they are embedded. Cited as a fact. Checked by web search (gardenprofessors.com), Dec 21 2026. [checked]
 
 ### Urban ecology
 
