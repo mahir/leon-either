@@ -220,6 +220,8 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Giuseppe Penone, Continuerà a crescere tranne che in quel punto (It Will Continue to Grow Except at That Point), begun 1968: a metal cast of the artist's own hand fixed around a young tree, so that the trunk grows around the grip. Title and date checked on giuseppepenone.com, Dec 21 2026; description [known]. Cited as an artist. [checked]
 - Trees and signs: a trunk adds a new layer of wood each year and grows over objects fixed to it, such as nailed signs, until they are embedded. Cited as a fact. Checked by web search (gardenprofessors.com), Dec 21 2026. [checked]
 - Ice cores: scientists drill long cylinders from the Greenland ice sheet, count its yearly layers downward, and study bubbles of ancient air trapped in the ice. Cited as a fact. Web search (NASA Earth Observatory, icecores.org, UCAR pages listed), Dec 22 2026; content [known].
+- Abbey of Saint-Maurice d'Agaune (in what is now Switzerland), perpetual psalmody (laus perennis): from about 522 or 523 several choirs of monks sang in rotation, day and night, without a break, until the ninth century, when canons replaced the monks. Cited as history. Wikipedia page read Dec 23 2026. [checked]
+- Stagger breathing: singers in a choir take their breaths at different times so that a long note has no audible gap; often taught as not breathing when your neighbour does. Cited as a fact. Wikipedia page read Dec 23 2026 for the technique; the wording of the rule [known]. [checked]
 
 ### Urban ecology
 
