@@ -223,6 +223,9 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Abbey of Saint-Maurice d'Agaune (in what is now Switzerland), perpetual psalmody (laus perennis): from about 522 or 523 several choirs of monks sang in rotation, day and night, without a break, until the ninth century, when canons replaced the monks. Cited as history. Wikipedia page read Dec 23 2026. [checked]
 - Stagger breathing: singers in a choir take their breaths at different times so that a long note has no audible gap; often taught as not breathing when your neighbour does. Cited as a fact. Wikipedia page read Dec 23 2026 for the technique; the wording of the rule [known]. [checked]
 - Ships' lamps and lighthouses: at night a vessel shows red on its port (left) side and green on its starboard (right) side, with white above; someone who sees red and green together is looking at a vessel pointed at them. Each lighthouse has its own pattern of flashes, called its characteristic. Sea charts mark wrecks with a small sign. Cited as facts. Web search listed navigation light pages (Wikipedia, NSW Government), Dec 23 2026; content [known].
+- Leonardo da Vinci, notebooks (Richter 779): an arch is a strength (or force) made out of two weaknesses, since each half tends to fall and each opposes the fall of the other. Cited as a thinker. Page read on sacred-texts.com, Dec 24 2026. [checked]
+- Windsor Guildhall: the story that Christopher Wren, told to add columns he thought unnecessary, left them short of the ceiling. The gap is real; there is little evidence that Wren was involved, so tell it only as a story. Wikipedia page read Dec 24 2026. [checked]
+- Easing the centring: a stone arch is built over a timber frame (centring), which is then lowered gradually by driving back pairs of wedges, so that the arch settles and takes its own weight. Cited as a fact. Building manual page on chestofbooks.com read Dec 24 2026. [checked]
 
 ### Urban ecology
 
