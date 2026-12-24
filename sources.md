@@ -222,6 +222,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Ice cores: scientists drill long cylinders from the Greenland ice sheet, count its yearly layers downward, and study bubbles of ancient air trapped in the ice. Cited as a fact. Web search (NASA Earth Observatory, icecores.org, UCAR pages listed), Dec 22 2026; content [known].
 - Abbey of Saint-Maurice d'Agaune (in what is now Switzerland), perpetual psalmody (laus perennis): from about 522 or 523 several choirs of monks sang in rotation, day and night, without a break, until the ninth century, when canons replaced the monks. Cited as history. Wikipedia page read Dec 23 2026. [checked]
 - Stagger breathing: singers in a choir take their breaths at different times so that a long note has no audible gap; often taught as not breathing when your neighbour does. Cited as a fact. Wikipedia page read Dec 23 2026 for the technique; the wording of the rule [known]. [checked]
+- Ships' lamps and lighthouses: at night a vessel shows red on its port (left) side and green on its starboard (right) side, with white above; someone who sees red and green together is looking at a vessel pointed at them. Each lighthouse has its own pattern of flashes, called its characteristic. Sea charts mark wrecks with a small sign. Cited as facts. Web search listed navigation light pages (Wikipedia, NSW Government), Dec 23 2026; content [known].
 
 ### Urban ecology
 
