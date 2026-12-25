@@ -227,6 +227,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Windsor Guildhall: the story that Christopher Wren, told to add columns he thought unnecessary, left them short of the ceiling. The gap is real; there is little evidence that Wren was involved, so tell it only as a story. Wikipedia page read Dec 24 2026. [checked]
 - Easing the centring: a stone arch is built over a timber frame (centring), which is then lowered gradually by driving back pairs of wedges, so that the arch settles and takes its own weight. Cited as a fact. Building manual page on chestofbooks.com read Dec 24 2026. [checked]
 - Donald Winnicott, "Communicating and Not Communicating Leading to a Study of Certain Opposites", 1963: on hiding, he writes that it is a joy to be hidden but a disaster not to be found. Cited as a psychoanalyst. Line confirmed by web search listings, Dec 24 2026; essay title and year [known]. [checked]
+- Martin Heidegger, Being and Time, 1927, section 17, on signs: the knot in a handkerchief can become inaccessible even to the person who tied it, so that another sign is needed; it does not stop being a sign but becomes obtrusive. Cited as a philosopher. Page 112 of the Macquarrie and Robinson translation read on beyng.com, Dec 25 2026. [checked]
 
 ### Urban ecology
 
