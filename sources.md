@@ -230,6 +230,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Martin Heidegger, Being and Time, 1927, section 17, on signs: the knot in a handkerchief can become inaccessible even to the person who tied it, so that another sign is needed; it does not stop being a sign but becomes obtrusive. Cited as a philosopher. Page 112 of the Macquarrie and Robinson translation read on beyng.com, Dec 25 2026. [checked]
 - Roman Jakobson, "On Linguistic Aspects of Translation", 1959: names three kinds of translation, in this order: intralingual (rewording within the same language), interlingual (between languages) and intersemiotic (into another system of signs). Cited as a linguist. Wikipedia page on the essay read Dec 25 2026. [checked]
 - Interpreters by convention speak in the first person, saying "I" for whoever has just spoken; in consecutive work they take brief notes, often in symbols. Cited as a fact. [known]
+- Jacques Derrida, The Animal That Therefore I Am (L'animal que donc je suis), from a long address given at the 1997 Cerisy conference: starts from being seen naked by his cat; "je suis" is both "I am" and "I follow", as the translator David Wills notes. Cited as a philosopher. English text (Critical Inquiry, 2002) and Wikipedia page consulted Dec 26 2026. [checked]
 
 ### Urban ecology
 
