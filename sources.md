@@ -228,6 +228,8 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Easing the centring: a stone arch is built over a timber frame (centring), which is then lowered gradually by driving back pairs of wedges, so that the arch settles and takes its own weight. Cited as a fact. Building manual page on chestofbooks.com read Dec 24 2026. [checked]
 - Donald Winnicott, "Communicating and Not Communicating Leading to a Study of Certain Opposites", 1963: on hiding, he writes that it is a joy to be hidden but a disaster not to be found. Cited as a psychoanalyst. Line confirmed by web search listings, Dec 24 2026; essay title and year [known]. [checked]
 - Martin Heidegger, Being and Time, 1927, section 17, on signs: the knot in a handkerchief can become inaccessible even to the person who tied it, so that another sign is needed; it does not stop being a sign but becomes obtrusive. Cited as a philosopher. Page 112 of the Macquarrie and Robinson translation read on beyng.com, Dec 25 2026. [checked]
+- Roman Jakobson, "On Linguistic Aspects of Translation", 1959: names three kinds of translation, in this order: intralingual (rewording within the same language), interlingual (between languages) and intersemiotic (into another system of signs). Cited as a linguist. Wikipedia page on the essay read Dec 25 2026. [checked]
+- Interpreters by convention speak in the first person, saying "I" for whoever has just spoken; in consecutive work they take brief notes, often in symbols. Cited as a fact. [known]
 
 ### Urban ecology
 
