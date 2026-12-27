@@ -231,6 +231,9 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Roman Jakobson, "On Linguistic Aspects of Translation", 1959: names three kinds of translation, in this order: intralingual (rewording within the same language), interlingual (between languages) and intersemiotic (into another system of signs). Cited as a linguist. Wikipedia page on the essay read Dec 25 2026. [checked]
 - Interpreters by convention speak in the first person, saying "I" for whoever has just spoken; in consecutive work they take brief notes, often in symbols. Cited as a fact. [known]
 - Jacques Derrida, The Animal That Therefore I Am (L'animal que donc je suis), from a long address given at the 1997 Cerisy conference: starts from being seen naked by his cat; "je suis" is both "I am" and "I follow", as the translator David Wills notes. Cited as a philosopher. English text (Critical Inquiry, 2002) and Wikipedia page consulted Dec 26 2026. [checked]
+- Gottlob Frege, The Foundations of Arithmetic (Die Grundlagen der Arithmetik), 1884, section 96: the mathematician can no more create things at will than the geographer can; he too can only discover what is there and name it. Cited as a philosopher. Quoted passage confirmed in a Synthese article (2024), Dec 26 2026. [checked]
+- G. H. Hardy and Srinivasa Ramanujan, the taxi number 1729: Hardy, visiting Ramanujan in hospital, called the number dull; Ramanujan answered that it is the smallest number that is the sum of two cubes in two different ways. Cited as history. Wikipedia page "1729 (number)" read Dec 26 2026. [checked]
+- Population Reference Bureau estimate: about 117 billion people have ever been born, a rough figure. Cited as a fact. PRB page read Dec 26 2026. [checked]
 
 ### Urban ecology
 
