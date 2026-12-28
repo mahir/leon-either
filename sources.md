@@ -235,6 +235,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - G. H. Hardy and Srinivasa Ramanujan, the taxi number 1729: Hardy, visiting Ramanujan in hospital, called the number dull; Ramanujan answered that it is the smallest number that is the sum of two cubes in two different ways. Cited as history. Wikipedia page "1729 (number)" read Dec 26 2026. [checked]
 - Population Reference Bureau estimate: about 117 billion people have ever been born, a rough figure. Cited as a fact. PRB page read Dec 26 2026. [checked]
 - Tunnel of Eupalinos, Samos, sixth century BC: a water tunnel of 1,036 metres dug from both sides of a mountain; because two nearly parallel lines might never meet, Eupalinos changed the direction of both tunnels near the middle so that they had to cross. Cited as a fact. Wikipedia page read Dec 27 2026. [checked]
+- The broken escalator phenomenon: people stepping onto a stopped escalator often lurch or feel off balance, even though they know it is not moving; tested with a moving sled by Raymond Reynolds and Adolfo Bronstein, 2003. Cited as a fact. Wikipedia page read Dec 28 2026. [checked]
 
 ### Urban ecology
 
