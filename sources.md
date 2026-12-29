@@ -236,6 +236,8 @@ Each of these is a different way for a work to exist. Rotate through them.
 - Population Reference Bureau estimate: about 117 billion people have ever been born, a rough figure. Cited as a fact. PRB page read Dec 26 2026. [checked]
 - Tunnel of Eupalinos, Samos, sixth century BC: a water tunnel of 1,036 metres dug from both sides of a mountain; because two nearly parallel lines might never meet, Eupalinos changed the direction of both tunnels near the middle so that they had to cross. Cited as a fact. Wikipedia page read Dec 27 2026. [checked]
 - The broken escalator phenomenon: people stepping onto a stopped escalator often lurch or feel off balance, even though they know it is not moving; tested with a moving sled by Raymond Reynolds and Adolfo Bronstein, 2003. Cited as a fact. Wikipedia page read Dec 28 2026. [checked]
+- Liezi (Lieh Tzu), Book II, The Yellow Emperor: a man who loves seagulls goes to the shore each morning and they flock to him; his father asks him to catch one or two, and the next day they wheel above him and will not come down. Cited as an old Chinese book. Lionel Giles translation, 1912, on archive.org, checked Dec 28 2026. [checked]
+- Scarecrows: birds get used to a motionless figure and the effect is almost always temporary; movement restores it. Cited as a fact. Mental Floss article read Dec 28 2026. [checked]
 
 ### Urban ecology
 
