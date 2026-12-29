@@ -238,6 +238,7 @@ Each of these is a different way for a work to exist. Rotate through them.
 - The broken escalator phenomenon: people stepping onto a stopped escalator often lurch or feel off balance, even though they know it is not moving; tested with a moving sled by Raymond Reynolds and Adolfo Bronstein, 2003. Cited as a fact. Wikipedia page read Dec 28 2026. [checked]
 - Liezi (Lieh Tzu), Book II, The Yellow Emperor: a man who loves seagulls goes to the shore each morning and they flock to him; his father asks him to catch one or two, and the next day they wheel above him and will not come down. Cited as an old Chinese book. Lionel Giles translation, 1912, on archive.org, checked Dec 28 2026. [checked]
 - Scarecrows: birds get used to a motionless figure and the effect is almost always temporary; movement restores it. Cited as a fact. Mental Floss article read Dec 28 2026. [checked]
+- Laura Bohannan among the Tiv in rural Nigeria: neighbours brought her small gifts of food such as eggs and okra; one had to bring something back, but never the exact value, since an exact return would suggest a wish to end the relationship, and bringing nothing made one a parasite. Retold by David Graeber, On the Moral Grounds of Economic Relations (and in Debt, 2011). Cited as an anthropologist. Graeber's essay read on theanarchistlibrary.org, Dec 29 2026. [checked]
 
 ### Urban ecology
 
