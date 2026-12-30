@@ -249,3 +249,5 @@ Each of these is a different way for a work to exist. Rotate through them.
 ## Works by Leon Either
 
 The published works are listed in works.json. Read it before writing so nothing repeats.
+- Francis Alÿs, The Loop, 1997: he travelled from Tijuana to San Diego without crossing the border between Mexico and the United States, flying the long way round by way of Australia, Asia and Canada. Cited as an artist. Ludwig Forum page read Dec 30 2026. [checked]
+- Magellan's voyage, the return of the Victoria, 1522: Antonio Pigafetta writes that at the Cape Verde islands it was Thursday ashore though Wednesday by the ship's count, and that eighteen men, most of them sick, came back to Spain. Cited as history. American Heritage article quoting Pigafetta read Dec 30 2026. [checked]
