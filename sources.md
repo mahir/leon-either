@@ -243,6 +243,8 @@ Each of these is a different way for a work to exist. Rotate through them.
 ### Urban ecology
 
 - Richard A. Fuller, Philip H. Warren and Kevin J. Gaston, Daytime noise predicts nocturnal singing in urban robins, Biology Letters, 2007: a study of European robins in Sheffield that found daytime noise predicted night singing more strongly than night-time light, suggesting robins move their song to the quiet hours. Not an artist; cited as a scientific paper. [checked]
+- The blind spot: Edme Mariotte described it in the 1660s; it lies about 12 to 15 degrees to the outer side of where each eye looks and is roughly 5.5 degrees wide and 7.5 high, and the brain fills it from the surroundings and the other eye. Cited as a fact. Wikipedia page read Dec 29 2026. [checked]
+- Charles II and the blind spot: he is said to have aimed it at a prisoner's head to "decapitate" him before the real beheading; tell it only as a story. Scientific American, "Mind the Gap", 2008, read Dec 29 2026. [checked]
 
 ## Works by Leon Either
 
