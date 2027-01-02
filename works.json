@@ -2301,5 +2301,23 @@
         "alt": "A black and white close-up looking along a cello's four strings to the bridge, with a hand holding the bow still in the air above them."
       }
     ]
+  },
+  {
+    "number": 129,
+    "slug": "all-of-us",
+    "title": "All of Us",
+    "date": "2027-01-01T21:00:00-05:00",
+    "form": "Found photograph, answered (a holiday snapshot marked ALL OF US that shows four people and the shadow of a fifth, paired with a new photograph taken from where the four stood, looking back at the place where the fifth had been; the two are hung facing each other)",
+    "text": "It came in a box of loose photographs. On the back somebody has written \"All of us, August\". On the front there are four people.\n\nThey are at the top of a beach, in front of some stone steps. A man with his trousers rolled up, an older woman in a cardigan, two girls holding one bucket between them. It takes a moment to find the fifth. There is a shadow on the sand at the bottom of the picture, with its elbows out.\n\nFor as long as it took to press the button, that was the most looked-at person on the beach. Four faces are turned to one spot, and all of them are pleased with what they find there. The older woman has started to say something to it.\n\nIn Las Meninas, Velázquez painted nine people in a room, and five of them look straight out at somebody standing where you are. A small mirror on the back wall hints that it is the king and queen. So you have been getting a look that was meant for someone else. The snapshot does the same.\n\nI found the steps, which have not changed, and stood with my back to them, and took the other half. It shows flat sand, and then the sea with a low sun on it. It is everything the four of them could see, without what they were looking at.\n\nMost families have one person who does this. You could go through the whole album and decide they had missed every holiday. To find them you have to stop looking for a face and look at how the others are looking.\n\nWhoever wrote on the back had counted properly.\n\nThe two photographs hang on opposite walls now, facing. There is no way to see both of them at once, and anyone who stops between them is standing in the sand, being smiled at.",
+    "images": [
+      {
+        "file": "all-of-us-1.jpg",
+        "alt": "A faded colour snapshot of four people smiling at the camera in front of stone steps at the top of a beach, with the shadow of the person taking the picture on the sand in the foreground."
+      },
+      {
+        "file": "all-of-us-2.jpg",
+        "alt": "An empty stretch of flat sand running down to a calm sea under a low sun, with nobody in sight."
+      }
+    ]
   }
 ]
